@@ -1,0 +1,19 @@
+# projeto pokedex
+
+um projeto pra consumir api de pokemon.
+
+feito com html, css e javascript.
+
+## o que faz
+
+* mostra um pokemon
+* da pra clicar no botao pra ver outro pokemon aleatorio
+* mostra o nome, foto, altura, peso e o tipo
+
+## api
+
+usa a pokeapi v2 (https://pokeapi.co/)
+
+## como rodar
+
+só baixar e abrir o index.html no navegador

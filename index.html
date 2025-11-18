@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Projeto API</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+    flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh; 
+            background-color: #f0f0f0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        
+        .pokemon-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+            width: 300px;
+        }
+        .pokemon-card img {
+            width: 150px;
+            height: 150px;
+        }
+        .pokemon-stats {
+            list-style: none; 
+            padding: 0;
+            text-align: left;
+            margin-top: 20px;
+        }
+        .pokemon-stats li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+            text-transform: capitalize; 
+        }
+        #btn-trocar {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        #btn-trocar:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pokemon-card">
+
+        <h1 id="pokemon-name">Carregando...</h1>
+        
+        <img id="pokemon-image" src="" alt="Imagem do Pokémon">
+
+        
+        <ul class="pokemon-stats">
+            <li id="pokemon-height">Altura: ...</li>
+            <li id="pokemon-weight">Peso: ...</li>
+            <li id="pokemon-types">Tipo(s): ...</li>
+        </ul>
+    </div>
+
+
+    <button id="btn-trocar">Novo Pokémon Aleatório!</button>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
